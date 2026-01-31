@@ -1,0 +1,16 @@
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 2px 12px;
+  font-size: 13px;
+  line-height: 22px;
+}
+
+.bid .price { color: #00c087; }
+.ask .price { color: #e84142; }
+
+.amount,
+.total {
+  text-align: right;
+  color: #ccc;
+}

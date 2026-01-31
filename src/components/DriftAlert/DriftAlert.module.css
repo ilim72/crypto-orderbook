@@ -1,0 +1,12 @@
+.banner {
+  background: #e84142;
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  font-size: 13px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
